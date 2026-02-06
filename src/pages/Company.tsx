@@ -1,5 +1,5 @@
 import PageHeader from "../components/PageHeader.tsx";
-import NewsList, { type NewsItem } from "../components/NewsList";
+import NewsList, { type NewsItem } from "../components/NewsList.tsx";
 
 export default function Company() {
   const newsItems2: NewsItem[] = [
